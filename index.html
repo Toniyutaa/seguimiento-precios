@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Productos Seguimiento</title>
+</head>
+
+<body>
+
+<h1>Instrucciones</h1>
+
+<p>
+Para cada producto:
+- abrir URL
+- usar variante si existe
+- extraer nombre y precio visible
+- si falla acceso/captcha/error: dejar precio vacío y explicar motivo en observaciones
+- usar hora Madrid DD/MM/YYYY HH:mm
+</p>
+
+<h1>Webhook</h1>
+
+<p>
+https://hook.eu1.make.com/v3v3ak2d26jhnnd2cvy63hzaufi2pkmo
+</p>
+
+<h1>Formato JSON</h1>
+
+<pre>
+{
+  "productos": [
+    {
+      "numero": 1,
+      "producto": "",
+      "variante": "",
+      "precio": "",
+      "fecha": "",
+      "observaciones": "",
+      "url": ""
+    }
+  ]
+}
+</pre>
+
+<h1>Productos</h1>
+
+<table border="1">
+
+<tr>
+<th>ID</th>
+<th>URL</th>
+<th>VARIANTE</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>https://www.zara.com/es/es/pantalon-relaxed-fit-pliegues-p06861391.html?v1=495716591</td>
+<td>negro 42</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>https://www.zara.com/es/es/pantalon-relaxed-fit-pliegues-p06861391.html?v1=495716591</td>
+<td>negro 40</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>https://www.zara.com/es/es/pantalon-balloon-fit-pliegues-cinturon-p05320805.html?v1=513294424</td>
+<td>negro 42</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>https://www.zara.com/es/es/pantalon-balloon-fit-pliegues-cinturon-p05320805.html?v1=513294424</td>
+<td>negro 40</td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>https://ruanovahealth.com/products/sal-de-mar-real-evaporada-sin-refinar-y-adulterar?variant=46669443432776</td>
+<td></td>
+</tr>
+
+<tr>
+<td>6</td>
+<td>https://nowwatch.org/product/now-watch-red-light/?v=12470fe406d4</td>
+<td></td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>https://ruanovahealth.com/products/electronite-2-0-emisor-iones-negativos-aumenta-salud-y-proteccion-radiacion?variant=47647950602568</td>
+<td></td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>https://ruanovahealth.com/products/activador-de-respuesta-molecular-3000-ppm?variant=50561877999944</td>
+<td>500ml</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>https://ruanovahealth.com/products/lamparita-portatil-pulsar</td>
+<td></td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>https://ruanovahealth.com/products/clip-amarillo-para-gafa-graduada-bloqueo-luz-azul-mejora-tu-sueno-y-salud</td>
+<td></td>
+</tr>
+
+</table>
+
+</body>
+</html>
